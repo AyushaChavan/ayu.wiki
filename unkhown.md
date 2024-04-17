@@ -13,3 +13,11 @@ browse-http://localost:8080
 new item-freestyle
 
 git -create repository-syit
+copy syit path
+command prompt
+git init,git status,git add.,git status
+git config --global user.email"ayushachavan2004@gmail.com"
+git config --global user.name "AyushaChavan"
+git commit -m"added hello world"
+git remote add origin "
+git 

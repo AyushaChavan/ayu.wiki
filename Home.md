@@ -11,7 +11,6 @@ for(i=0; i<row; i++)
 //inner loop for columns  
 for(j=0; j<=i; j++)   
 {   
-//prints stars   
 System.out.print("* ");   
 }   
 //throws the cursor in a new line after printing each line  
@@ -21,15 +20,11 @@ System.out.println();
 }  
 
 2)
-import java.util.Scanner;  
 public class RightPascalTrianglePattern  
 {  
 public static void main(String[] args)  
 {  
-int i, j, rows;  
-Scanner sc = new Scanner(System.in);  
-System.out.print("Enter the number of rows you want to print: ");  
-rows = sc.nextInt();          
+int i, j, rows=4;            
 for (i= 0; i<= rows-1; i++)  
 {  
 for (j=0; j<=i; j++)   
@@ -48,11 +43,10 @@ System.out.println("");
 }  
 }  
 }  
-*
-**
-***
-****
-***
-**
-*
-*
+* 
+* * 
+* * * 
+* * * * 
+* * * 
+* * 
+* 
